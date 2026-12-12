@@ -1,0 +1,4 @@
+# Core parser (raw_core.py): Python standard library only, no installation needed.
+# Legacy scripts:
+openpyxl>=3.0    # optional: XLSX table output in raw_to_table.py
+originpro>=1.0   # optional: only for raw_to_origin.py (ships with Origin Pro)
